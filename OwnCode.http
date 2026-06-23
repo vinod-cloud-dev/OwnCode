@@ -1,0 +1,6 @@
+@OwnCode_HostAddress = http://localhost:5100
+
+GET {{OwnCode_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
